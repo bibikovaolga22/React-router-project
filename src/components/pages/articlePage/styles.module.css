@@ -1,0 +1,50 @@
+.content {
+  background-color: rgb(180, 180, 244);
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  border-radius: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+  margin-top: 50px;
+}
+.content img {
+  width: 400px;
+  height: 400px;
+}
+.content h2 {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  text-align: center;
+  font-weight: 600;
+  color: rgb(65, 7, 98);
+  margin-top: 40px;
+}
+.content ul {
+  padding: 100px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.content ul li {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  line-height: 1.5;
+}
+.content button {
+  background-color: rgb(209, 192, 4);
+  padding: 20px 40px;
+  font-size: 1.1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  color: rgb(65, 7, 98);
+  width: 200px;
+  border: none;
+  margin: 10px;
+}
+.content div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
